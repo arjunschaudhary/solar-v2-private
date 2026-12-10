@@ -27,6 +27,10 @@ Solar EPC CRM and operations application that manages the journey from enquiry c
 | Management | Display operational counts and queue a daily summary email |
 | SolarOps AI | Search synthetic customers, inspect projects, find delays, explain stalls, retrieve SOP guidance, and show safe tool activity |
 
+## Operating flow
+
+![Solar EPC operating flow: enquiry intake, validation, ownership, follow-ups, site visit, versioned proposal, human approval, delivery tracking, then Accepted, Declined or Needs review branches](docs/solar-epc-flow.svg)
+
 ## Architecture
 
 ```mermaid

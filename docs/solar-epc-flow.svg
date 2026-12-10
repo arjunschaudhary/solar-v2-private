@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" role="img" aria-label="Solar EPC flow diagram: enquiry intake, validation, ownership, follow-ups, site visit, versioned proposal, human approval, delivery tracking, then Accepted, Declined or Needs review branches">
+  <rect width="1672" height="941" fill="#faf3e2"/>
+  <text x="60" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#221a12">Solar EPC — from enquiry to conversion</text>
+  <text x="60" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#6f6152">One shared record in Google Sheets — the app, the bridge and n8n all work from it.</text>
+
+  <!-- Row 1: steps 01–04 -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <g>
+      <rect x="60" y="160" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="240" y="196" font-size="22" font-weight="700" fill="#d9eae2">01</text>
+      <text x="240" y="232" font-size="26" fill="#fffdf6">Validate &amp; dedupe</text>
+      <text x="240" y="264" font-size="19" fill="#d9eae2">Google Form › n8n 01</text>
+    </g>
+    <g>
+      <rect x="464" y="160" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="644" y="196" font-size="22" font-weight="700" fill="#d9eae2">02</text>
+      <text x="644" y="232" font-size="26" fill="#fffdf6">Lead intelligence</text>
+      <text x="644" y="264" font-size="19" fill="#d9eae2">Sheets · AI_Lead_Intelligence</text>
+    </g>
+    <g>
+      <rect x="868" y="160" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="1048" y="196" font-size="22" font-weight="700" fill="#d9eae2">03</text>
+      <text x="1048" y="232" font-size="26" fill="#fffdf6">Assign owner</text>
+      <text x="1048" y="264" font-size="19" fill="#d9eae2">Sheets · Team_Assignment</text>
+    </g>
+    <g>
+      <rect x="1272" y="160" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="1452" y="196" font-size="22" font-weight="700" fill="#d9eae2">04</text>
+      <text x="1452" y="232" font-size="26" fill="#fffdf6">Follow up</text>
+      <text x="1452" y="264" font-size="19" fill="#d9eae2">n8n 02 + 03 · Gmail</text>
+    </g>
+    <g fill="#c65a2e" font-size="34" font-weight="700">
+      <text x="440" y="238">›</text>
+      <text x="844" y="238">›</text>
+      <text x="1248" y="238">›</text>
+    </g>
+  </g>
+
+  <!-- Turn arrow down to row 2 -->
+  <polygon points="1443,302 1461,302 1452,320" fill="#c65a2e"/>
+
+  <!-- Row 2: steps 05–08, right to left -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <g>
+      <rect x="1272" y="340" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="1452" y="376" font-size="22" font-weight="700" fill="#d9eae2">05</text>
+      <text x="1452" y="412" font-size="26" fill="#fffdf6">Site visit</text>
+      <text x="1452" y="444" font-size="19" fill="#d9eae2">n8n 04 · Calendar</text>
+    </g>
+    <g>
+      <rect x="868" y="340" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="1048" y="376" font-size="22" font-weight="700" fill="#d9eae2">06</text>
+      <text x="1048" y="412" font-size="26" fill="#fffdf6">Version proposal</text>
+      <text x="1048" y="444" font-size="19" fill="#d9eae2">n8n 05 · Docs + Drive</text>
+    </g>
+    <g>
+      <rect x="464" y="340" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="644" y="376" font-size="22" font-weight="700" fill="#d9eae2">07</text>
+      <text x="644" y="412" font-size="26" fill="#fffdf6">Human approval</text>
+      <text x="644" y="444" font-size="19" fill="#d9eae2">Operator · share + accept</text>
+    </g>
+    <g>
+      <rect x="60" y="340" width="360" height="132" rx="16" fill="#0f5f5c"/>
+      <text x="240" y="376" font-size="22" font-weight="700" fill="#d9eae2">08</text>
+      <text x="240" y="412" font-size="26" fill="#fffdf6">Deliver &amp; track</text>
+      <text x="240" y="444" font-size="19" fill="#d9eae2">Delivery_Queue · Activity_Log</text>
+    </g>
+    <g fill="#c65a2e" font-size="34" font-weight="700">
+      <text x="1248" y="418">‹</text>
+      <text x="844" y="418">‹</text>
+      <text x="440" y="418">‹</text>
+    </g>
+  </g>
+
+  <!-- Divider -->
+  <line x1="60" y1="540" x2="1612" y2="540" stroke="#e0d0b4" stroke-width="2"/>
+  <rect x="686" y="516" width="300" height="48" rx="24" fill="#faf3e2" stroke="#e0d0b4" stroke-width="2"/>
+  <text x="836" y="548" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#6f6152" text-anchor="middle">Branching paths</text>
+
+  <!-- Branch cards -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <g>
+      <rect x="52" y="580" width="496" height="250" rx="16" fill="#fffdf6" stroke="#e0d0b4" stroke-width="2"/>
+      <text x="300" y="632" font-size="28" font-weight="700" fill="#0f5f5c">Accepted</text>
+      <line x1="112" y1="652" x2="488" y2="652" stroke="#d9eae2" stroke-width="2"/>
+      <text x="300" y="696" font-size="23" fill="#221a12">Proposal shared</text>
+      <polygon points="291,710 309,710 300,726" fill="#c65a2e"/>
+      <text x="300" y="750" font-size="23" fill="#221a12">Acceptance recorded</text>
+      <polygon points="291,764 309,764 300,780" fill="#c65a2e"/>
+      <text x="300" y="804" font-size="23" fill="#221a12">Converted</text>
+    </g>
+    <g>
+      <rect x="588" y="580" width="496" height="250" rx="16" fill="#fffdf6" stroke="#e0d0b4" stroke-width="2"/>
+      <text x="836" y="632" font-size="28" font-weight="700" fill="#9e4520">Declined</text>
+      <line x1="648" y1="652" x2="1024" y2="652" stroke="#f6ddd0" stroke-width="2"/>
+      <text x="836" y="696" font-size="23" fill="#221a12">Proposal declined</text>
+      <polygon points="827,710 845,710 836,726" fill="#c65a2e"/>
+      <text x="836" y="750" font-size="23" fill="#221a12">Enquiry marked Lost</text>
+      <polygon points="827,764 845,764 836,780" fill="#c65a2e"/>
+      <text x="836" y="804" font-size="23" fill="#221a12">Pending work stopped</text>
+    </g>
+    <g>
+      <rect x="1124" y="580" width="496" height="250" rx="16" fill="#fffdf6" stroke="#e0d0b4" stroke-width="2"/>
+      <text x="1372" y="632" font-size="28" font-weight="700" fill="#c65a2e">Needs review</text>
+      <line x1="1184" y1="652" x2="1560" y2="652" stroke="#f6ddd0" stroke-width="2"/>
+      <text x="1372" y="696" font-size="23" fill="#221a12">Send outcome uncertain</text>
+      <polygon points="1363,710 1381,710 1372,726" fill="#c65a2e"/>
+      <text x="1372" y="750" font-size="23" fill="#221a12">Held — never auto-retried</text>
+      <polygon points="1363,764 1381,764 1372,780" fill="#c65a2e"/>
+      <text x="1372" y="804" font-size="23" fill="#221a12">Operator verifies + reconciles</text>
+    </g>
+  </g>
+
+  <text x="836" y="872" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#6f6152" text-anchor="middle">Automation paused by design · SEND_MODE=TEST · AUTOMATION_ENABLED=No · 6 workflows inactive</text>
+  <text x="836" y="912" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#6f6152" text-anchor="middle">Every outcome lands in the Activity_Log.</text>
+</svg>
